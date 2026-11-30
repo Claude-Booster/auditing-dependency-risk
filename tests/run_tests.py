@@ -13,6 +13,17 @@ ROOT = Path(__file__).resolve().parent.parent
 FIX = ROOT / "tests" / "fixtures"
 PATTERNS = json.loads((ROOT / "data" / "patterns.json").read_text(encoding="utf-8"))
 SPEC_TOOLS = ["Read", "Grep", "Glob"]
+
+# Hardening files are repository tooling, not part of the skill (see the submission set).
+REPO_INFRA = {".git", ".githooks", ".github", ".gitignore", "CLAUDE.md"}
+
+
+def own_files():
+    """Yield the skill's own files: everything except the top-level repository tooling."""
+    for p in ROOT.rglob("*"):
+        if p.relative_to(ROOT).parts[0] not in REPO_INFRA:
+            yield p
+
 SEV = PATTERNS["severity_order"]
 
 
@@ -452,7 +463,7 @@ class TestDataAndSchemas(unittest.TestCase):
 
 def skill_files():
     skip = {"edge"}
-    for p in ROOT.rglob("*"):
+    for p in own_files():
         if p.is_file() and "__pycache__" not in p.parts and not (skip & set(p.parts)):
             yield p
 
