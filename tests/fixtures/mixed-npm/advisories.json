@@ -1,0 +1,5 @@
+{
+  "advisories": [
+    { "id": "SYNTH-2026-1001", "ecosystem": "npm", "package": "acme-parse", "affected_below": "1.2.5", "fixed": "1.2.5", "cvss": 7.5, "summary": "Synthetic parser advisory" }
+  ]
+}

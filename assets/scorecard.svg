@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
+  <title id="t">Scorecard</title>
+  <desc id="d">Measured results: 50 of 50 tests pass; SkillSpector static scan risk 0 SAFE with 0 findings, no baseline.</desc>
+  <rect width="900" height="260" fill="#0f1b2d"/>
+  <g font-family="Consolas, monospace" fill="#f5f1e6">
+    <text x="40" y="50" font-size="26" font-weight="700">auditing-dependency-risk  scorecard</text>
+    <rect x="40" y="80" width="250" height="130" fill="none" stroke="#f2a900" stroke-width="3"/>
+    <text x="165" y="140" font-size="48" text-anchor="middle" fill="#f2a900">50/50</text>
+    <text x="165" y="180" font-size="16" text-anchor="middle">tests passing</text>
+    <rect x="325" y="80" width="250" height="130" fill="none" stroke="#f2a900" stroke-width="3"/>
+    <text x="450" y="140" font-size="48" text-anchor="middle" fill="#f2a900">0 SAFE</text>
+    <text x="450" y="180" font-size="16" text-anchor="middle">static scan risk</text>
+    <rect x="610" y="80" width="250" height="130" fill="none" stroke="#f2a900" stroke-width="3"/>
+    <text x="735" y="140" font-size="48" text-anchor="middle" fill="#f2a900">7</text>
+    <text x="735" y="180" font-size="16" text-anchor="middle">eval scenarios</text>
+    <text x="40" y="240" font-size="14" fill="#9fb4cc">0 findings, no baseline, completeness complete</text>
+  </g>
+</svg>

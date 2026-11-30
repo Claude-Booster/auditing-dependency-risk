@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Auditing Dependency Risk</title>
+  <desc id="d">Banner: manifests and lockfiles in, ranked remediation plan out.</desc>
+  <rect width="1200" height="300" fill="#0f1b2d"/>
+  <rect x="0" y="0" width="12" height="300" fill="#f2a900"/>
+  <text x="60" y="110" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#f5f1e6">Auditing Dependency Risk</text>
+  <text x="60" y="160" font-family="Consolas, monospace" font-size="22" fill="#9fb4cc">CVEs, typosquats, unpinned sources, license conflicts</text>
+  <text x="60" y="200" font-family="Consolas, monospace" font-size="22" fill="#9fb4cc">read-only, evidence-cited, human-gated</text>
+  <text x="60" y="262" font-family="Consolas, monospace" font-size="18" fill="#f2a900">#devsecops  #agent-skills  #secure-by-default  #reasoning</text>
+  <g transform="translate(860 60)" fill="none" stroke="#f2a900" stroke-width="3">
+    <rect x="0" y="0" width="90" height="110"/>
+    <rect x="120" y="30" width="90" height="110"/>
+    <rect x="240" y="60" width="90" height="110"/>
+    <path d="M90 55 H120 M210 85 H240"/>
+  </g>
+  <g fill="#f5f1e6" font-family="Consolas, monospace" font-size="16">
+    <text x="880" y="120">lock</text>
+    <text x="990" y="150">rules</text>
+    <text x="1110" y="180">fix</text>
+  </g>
+</svg>

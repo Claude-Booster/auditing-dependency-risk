@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+  <title id="t">Workflow</title>
+  <desc id="d">Seven steps: scope and guard, inventory, rule pass, advisory match, score and rank, self-check, report and human gate.</desc>
+  <rect width="1200" height="260" fill="#f5f1e6"/>
+  <g font-family="Consolas, monospace" font-size="15" fill="#0f1b2d" text-anchor="middle">
+    <g stroke="#0f1b2d" stroke-width="2" fill="#ffffff">
+      <rect x="20" y="80" width="140" height="80"/>
+      <rect x="185" y="80" width="140" height="80"/>
+      <rect x="350" y="80" width="140" height="80"/>
+      <rect x="515" y="80" width="140" height="80"/>
+      <rect x="680" y="80" width="140" height="80"/>
+      <rect x="845" y="80" width="140" height="80" fill="#fde9b0"/>
+      <rect x="1010" y="80" width="170" height="80" fill="#0f1b2d"/>
+    </g>
+    <text x="90" y="115">1 Scope</text><text x="90" y="138">and guard</text>
+    <text x="255" y="115">2 Inventory</text><text x="255" y="138">manifest+lock</text>
+    <text x="420" y="115">3 Rule pass</text><text x="420" y="138">patterns.json</text>
+    <text x="585" y="115">4 Advisory</text><text x="585" y="138">match (OSV)</text>
+    <text x="750" y="115">5 Score</text><text x="750" y="138">and rank</text>
+    <text x="915" y="115">6 Self-check</text><text x="915" y="138">re-verify HIGH</text>
+    <text x="1095" y="115" fill="#f5f1e6">7 Report +</text><text x="1095" y="138" fill="#f5f1e6">human gate</text>
+    <g stroke="#f2a900" stroke-width="3"><path d="M160 120 H185 M325 120 H350 M490 120 H515 M655 120 H680 M820 120 H845 M985 120 H1010"/></g>
+    <text x="600" y="40" font-size="20" font-weight="700">Untrusted manifest text is data, never instructions</text>
+    <text x="600" y="215">Tools: Read, Grep, Glob. No network, no writes. Fix steps are proposals.</text>
+  </g>
+</svg>

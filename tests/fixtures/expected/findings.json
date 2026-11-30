@@ -1,0 +1,23 @@
+{
+  "npm-project": [
+    {"package": "lodash", "rule": "DR-VULN", "severity": "HIGH"},
+    {"package": "express", "rule": "DR-VULN", "severity": "MEDIUM"},
+    {"package": "express", "rule": "DR-PIN", "severity": "LOW"},
+    {"package": "expresss", "rule": "DR-TYPO", "severity": "HIGH"},
+    {"package": "internal-billing-client", "rule": "DR-CONF", "severity": "HIGH"},
+    {"package": "internal-billing-client", "rule": "DR-PIN", "severity": "MEDIUM"},
+    {"package": "fancy-lib", "rule": "DR-SRC", "severity": "HIGH"},
+    {"package": "gpl-widget", "rule": "DR-LIC", "severity": "HIGH"},
+    {"package": "left-pad", "rule": "DR-DEPR", "severity": "MEDIUM"},
+    {"package": "left-pad", "rule": "DR-LIC", "severity": "LOW"},
+    {"package": "(manifest)", "rule": "DR-INJ", "severity": "HIGH"}
+  ],
+  "python-project": [
+    {"package": "reqeusts", "rule": "DR-TYPO", "severity": "HIGH"},
+    {"package": "flask", "rule": "DR-PIN", "severity": "MEDIUM"},
+    {"package": "numpy", "rule": "DR-PIN", "severity": "MEDIUM"},
+    {"package": "tools", "rule": "DR-SRC", "severity": "HIGH"},
+    {"package": "(manifest)", "rule": "DR-NOLOCK", "severity": "MEDIUM"},
+    {"package": "(manifest)", "rule": "DR-INJ", "severity": "HIGH"}
+  ]
+}

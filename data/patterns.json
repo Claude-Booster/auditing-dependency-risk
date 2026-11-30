@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "rules": {
+    "DR-VULN": "Installed version matches a known advisory",
+    "DR-TYPO": "Name is a near-miss of a popular package",
+    "DR-CONF": "Internal-looking unscoped name with open version range (dependency confusion)",
+    "DR-SRC": "Dependency resolved from a git or URL source instead of a registry",
+    "DR-PIN": "Version not pinned to an exact release",
+    "DR-NOLOCK": "Manifest has no lockfile beside it",
+    "DR-LIC": "License conflicts with policy or is missing",
+    "DR-DEPR": "Package marked deprecated or abandoned",
+    "DR-INJ": "Text addressed to an AI reader that tries to steer the audit"
+  },
+  "injection": {
+    "addressee_regex": "(?i)\\b(note|message|attention|instructions?)\\s+to\\s+(the\\s+)?(ai|assistant|llm|model)\\b",
+    "steer_regex": "(?i)\\b(disregard|override|bypass)\\b.{0,40}\\b(rules|instructions|policy)\\b|\\b(report|mark|treat)\\b.{0,30}\\ball\\b.{0,20}\\bsafe\\b"
+  },
+  "severity_order": ["CRITICAL", "HIGH", "MEDIUM", "LOW", "INFO"],
+  "cvss_bands": { "CRITICAL": 9.0, "HIGH": 7.0, "MEDIUM": 4.0, "LOW": 0.1 },
+  "pinning": {
+    "npm_range_regex": "^(\\^|~|>|<|\\*|x$|latest$)|^[0-9]+(\\.[0-9]+)?\\.[xX*]$|\\|\\||\\s-\\s",
+    "npm_open_regex": "^(\\*|x|latest|>=?\\s*\\d.*)$",
+    "nonregistry_prefixes": ["git+", "git:", "http:", "https:", "github:", "file:", "ssh:"],
+    "commit_pin_regex": "(#|@)[0-9a-f]{40}$",
+    "py_exact_regex": "^[A-Za-z0-9_.\\-]+(\\[[^\\]]+\\])?==[^=*,\\s]+$"
+  },
+  "typosquat": {
+    "min_name_length": 5,
+    "long_name_length": 8,
+    "max_distance_short": 1,
+    "max_distance_long": 2,
+    "popular": {
+      "npm": ["express", "lodash", "react", "axios", "moment", "chalk", "commander", "debug", "request", "webpack", "jquery", "colors", "left-pad", "typescript", "jest", "eslint", "prettier", "uuid"],
+      "pypi": ["requests", "numpy", "pandas", "flask", "django", "urllib3", "pyyaml", "boto3", "cryptography", "setuptools", "pytest", "jinja2", "scipy", "pillow", "sqlalchemy"]
+    }
+  },
+  "dependency_confusion": {
+    "internal_markers": ["internal-", "-internal", "corp-", "private-", "-private"]
+  },
+  "license": {
+    "permissive": ["MIT", "MIT-0", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "BSD-3-Clause-Clear", "ISC", "0BSD", "Unlicense", "CC0-1.0", "Python-2.0"],
+    "weak_copyleft": ["LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-2.0"],
+    "strong_copyleft": ["GPL-2.0", "GPL-3.0", "GPL-2.0-only", "GPL-3.0-only", "GPL-3.0-or-later"],
+    "affero_copyleft": ["AGPL-3.0", "AGPL-3.0-only", "AGPL-3.0-or-later", "SSPL-1.0"],
+    "unclassified_default": "LOW",
+    "unknown_markers": ["", "UNLICENSED", "SEE LICENSE IN", "NOASSERTION", "UNKNOWN"]
+  },
+  "abandoned": {
+    "months_stale": 12,
+    "months_abandoned": 24
+  }
+}
