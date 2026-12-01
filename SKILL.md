@@ -1,9 +1,8 @@
 ---
 name: auditing-dependency-risk
-description: >-
-  Audits dependency manifests and lockfiles for known CVEs, unpinned or abandoned packages, typosquats, and license conflicts, then produces a prioritized remediation plan. Use when the user asks to check dependencies, review an SBOM, or assess supply-chain risk.
+description: Audits dependency manifests and lockfiles for known CVEs, unpinned or abandoned packages, typosquats, and license conflicts, then produces a prioritized remediation plan. Use when the user asks to check dependencies, review an SBOM, or assess supply-chain risk.
 license: MIT
-allowed-tools: [Read, Grep, Glob]
+allowed-tools: Read, Grep, Glob
 metadata:
   version: 0.1.0
   category: DevSecOps / Supply Chain
@@ -11,8 +10,7 @@ metadata:
   owner: ACME
   deployment: Hybrid (local manifests + OSV.dev)
   tags: "devsecops, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Auditing Dependency Risk
