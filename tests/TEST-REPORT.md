@@ -15,5 +15,5 @@ The rule logic is LLM reasoning at run time. The test module mirrors it as a sma
 
 ## SkillSpector static scan
 
-`scan_skill.py <skill> --out <scratch>` (full folder, static, no LLM stage, no baseline): 0 findings, risk 0 SAFE, completeness complete.
+`scan_skill.py <skill> --out <scratch>`: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
 Vulnerable pins, typosquat names, and injection text are built in memory from fragments in `tests/run_tests.py`; no malicious fixture is stored on disk. Only benign fixtures remain (empty, binary and unicode edge files, exact-pinned mixed-npm and mixed-python eval inputs, golden findings JSON).
