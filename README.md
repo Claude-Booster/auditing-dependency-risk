@@ -64,7 +64,7 @@ Without advisory data the skill reports "CVE status NOT VERIFIED" and never grad
 - Fails closed on missing, empty, binary, or non-UTF-8 input; labels gaps instead of fabricating.
 - Never invents CVE ids, versions, dates, or licenses.
 - Every remediation is a proposal needing human approval.
-- Scan: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification. Malicious-looking test inputs (injection text, vulnerable pins, typosquat names) are assembled in memory at test time and never stored as files.
+- Scan: SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification. Malicious-looking test inputs (injection text, vulnerable pins, typosquat names) are assembled in memory at test time and never stored as files.
 
 ![scorecard](assets/scorecard.svg)
 
